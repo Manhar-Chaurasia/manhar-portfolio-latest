@@ -40,7 +40,7 @@ body{margin:0}
 .fl{animation:mc-f 6s ease-in-out infinite}.fl2{animation:mc-f 7s ease-in-out -3s infinite}
 .cmp{border-collapse:separate;border-spacing:0;overflow:clip;width:100%}.cmp th,.cmp td{border-bottom:1px solid var(--line);text-align:left;vertical-align:top}.cmp tbody tr:last-child td,.cmp tbody tr:last-child th{border-bottom:0}
 @keyframes mc-mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}@keyframes mc-mq2{from{transform:translateX(-50%)}to{transform:translateX(0)}}@keyframes mc-f{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}@keyframes mc-p{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--acc) 60%,transparent)}70%,100%{box-shadow:0 0 0 9px transparent}}
-@media (max-width:640px){header .nl{display:none}}@media (prefers-reduced-motion:reduce){.mq{animation-duration:90s}.fl,.fl2{animation:none}.g:hover,.btn:hover,.tc:hover{transform:none}}
+@media (max-width:640px){header .nl{display:none}header nav{flex-wrap:nowrap!important;padding:12px 16px!important;gap:12px!important}header nav>div{gap:10px!important;flex-wrap:nowrap!important}header nav>a{font-size:14px!important;white-space:nowrap;min-width:0}header nav>a img{width:26px!important;height:26px!important;flex:none}header nav>a{overflow:hidden}header .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}header button{width:40px!important;height:40px!important;flex:none}header .btn{padding:10px 14px!important;font-size:14px;white-space:nowrap}}@media (prefers-reduced-motion:reduce){.mq{animation-duration:90s}.fl,.fl2{animation:none}.g:hover,.btn:hover,.tc:hover{transform:none}}
 
 .ic-sun,.ic-moon{display:inline-flex}.mc[data-theme=light] .ic-sun{display:none}.mc[data-theme=dark] .ic-moon{display:none}html{scroll-behavior:smooth}
 </style>
@@ -54,7 +54,7 @@ body{margin:0}
 <nav style="max-width: 1200px; margin: 0 auto; padding: 12px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap">
 <a href="#top" style="display: flex; align-items: center; gap: 10px; font-weight: 600; font-size: 15px; letter-spacing: -0.01em">
 <img src="assets/favicon.svg" alt="" style="width: 28px; height: 28px; border-radius: 8px">
-Manhar Chaurasia
+<span class="nm">Manhar Chaurasia</span>
 </a>
 <div style="display: flex; align-items: center; gap: 24px; flex-wrap: wrap; font-size: 14px">
 <a class="nl" href="#work" style="color: var(--mute)">Work</a>
